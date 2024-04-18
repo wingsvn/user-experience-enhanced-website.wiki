@@ -2,6 +2,8 @@ Welcome to the user-experience-enhanced-website wiki!
 
 Ontwerp en maak een website voor een opdrachtgever waarbij je de website verrijkt volgens het principe van progressive enhancement.
 
+Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever. Hiervoor moet je data opslaan met een formulier en POST en ga je client-side de website verrijken met loading states, feedback en success states.
+
 
 
 **definitions of done**
