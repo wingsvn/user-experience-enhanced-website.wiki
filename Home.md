@@ -23,8 +23,12 @@ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST AP
 - [ ] 2.1.3 m: je houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever 
 - [ ] 2.4.2 m: je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
+***
+
 - [ ] 2.4.3 p: je bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases
 - [ ] 2.5.1 l: 
+
+***
 
 - [ ] 2.1.2 m: je combineert aangeboden principes en conventies op het gebied van frontend design en development 
 - [ ] 2.3.2 c: je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden
