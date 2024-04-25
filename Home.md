@@ -20,10 +20,10 @@ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST AP
 
 **gedragscriteria**
 
-- [ ] 2.5.3 l: Je kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar 
-- [ ] 2.1.2 m: je combineert aangeboden principes en conventies op het gebied van frontend design en development 
-- [ ] 2.1.3 m: je houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever 
-- [ ] 2.4.2 m: je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
+- [x] 2.5.3 l: Je kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar 
+- [x] 2.1.2 m: je combineert aangeboden principes en conventies op het gebied van frontend design en development 
+- [x] 2.1.3 m: je houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever 
+- [x] 2.4.2 m: je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
 ***
 
